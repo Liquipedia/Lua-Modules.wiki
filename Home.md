@@ -15,7 +15,7 @@ This wiki documents best practices for the Lua-Modules repo.
 7) Click "Commit changes"
 
 ### Creating a new file
-1. Go to https://github.com/Liquipedia/Lua-Modules and navigate to the file you want to change
+1. Go to https://github.com/Liquipedia/Lua-Modules and navigate to the directory where you want to create the file
 2. Select the correct branch you want to commit into (for new PRs it is `main`)
 3. Click "Add file" -> "Create new file"
 4. Make your changes
