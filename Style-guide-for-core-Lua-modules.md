@@ -63,9 +63,9 @@ Many people on Liquipedia are not programmers or are still learning. Because of 
 Every module that is in active use should have such documentation on the module page. The following structure for Module docs is convention:
 
 * A brief paragraph up top summarising the module
-* A '''Usage''' section highlighting any prerequisites needing for the module to work properly. This section can also show examples.
-* An '''API''' section, using [Template:ApiDoc](https://liquipedia.net/commons/Template:ApiDoc).
-* If wanted, a '''See Also''' section linking to related templates and modules.
+* A **Usage** section highlighting any prerequisites needing for the module to work properly. This section can also show examples.
+* An **API** section, using [Template:ApiDoc](https://liquipedia.net/commons/Template:ApiDoc).
+* If wanted, a **See Also** section linking to related templates and modules.
 
 # Coding patterns
 ## Avoid magical numbers
