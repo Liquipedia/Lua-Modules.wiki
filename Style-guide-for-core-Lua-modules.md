@@ -2,6 +2,10 @@
 Keep code simple. Work within platform constraints to minimize user-facing errors. Use the power of lua while not abusing it. Keep in mind the Liquipedia contributor.
 
 # Table of Contents
+* [Module basics](#module-basics)
+    * [Module structure](#module-structure)
+* [Philosophy](#philosophy)
+    * [The user should not see errors](#the-user-should-not-see-errors)
 
 # Module basics
 ## Module structure
