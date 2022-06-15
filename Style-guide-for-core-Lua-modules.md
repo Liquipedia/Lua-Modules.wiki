@@ -14,7 +14,7 @@ Keep code simple. Work within platform constraints to minimize user-facing error
     * [Use uppercase for global variables and constants](#use-uppercase-for-global-variables-and-constants)
     * [Prefix private identifiers with _](#prefix-private-identifiers-with-_)
     * [Prefer names recognizable to all audiences](#prefer-names-recognizable-to-all-audiences)
-# [Formatting](#formatting)
+* [Formatting](#formatting)
     * [Add a newline after a function](#add-a-newline-after-a-function)
     * [Surround inner statements with brackets](#surround-inner-statements-with-brackets)
 * [Files](#files)
