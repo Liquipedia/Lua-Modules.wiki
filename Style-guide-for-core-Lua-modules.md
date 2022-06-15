@@ -6,6 +6,19 @@ Keep code simple. Work within platform constraints to minimize user-facing error
     * [Module structure](#module-structure)
 * [Philosophy](#philosophy)
     * [The user should not see errors](#the-user-should-not-see-errors)
+    * [Keep in mind the target audience](#keep-in-mind-the-target-audience)
+* [Documentation](#documentation)
+* [Coding patterns](#coding-patterns)
+    * [Avoid magical numbers](#avoid-magical-numbers)
+* [Naming](#naming)
+    * [Use uppercase for global variables and constants](#use-uppercase-for-global-variables-and-constants)
+    * [Prefix private identifiers with _](#prefix-private-identifiers-with-_)
+    * [Prefer names recognizable to all audiences](#prefer-names-recognizable-to-all-audiences)
+# [Formatting](#formatting)
+    * [Add a newline after a function](#add-a-newline-after-a-function)
+    * [Surround inner statements with brackets](#surround-inner-statements-with-brackets)
+* [Files](#files)
+    * [Location of child components](#location-of-child-components)
 
 # Module basics
 ## Module structure
