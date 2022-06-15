@@ -1,4 +1,4 @@
-#tl;dr
+# tl;dr
 Keep code simple. Work within platform constraints to minimize user-facing errors. Use the power of lua while not abusing it. Keep in mind the Liquipedia contributor.
 
 # Table of Contents
