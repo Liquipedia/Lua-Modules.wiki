@@ -82,7 +82,7 @@ To indicate a variable or function is not to be used outside a module, prefix it
 When faced with a naming dilemma between a more generally used term in English and what is perhaps a more accurate term from software engineering, prefer the English term to facilitate understanding.
 
 # Formatting
-## Add a newline after a function
+### Add a newline after a function
 Functions should be followed by a newline.
 
 ### Surround inner statements with brackets
