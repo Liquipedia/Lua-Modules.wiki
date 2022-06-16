@@ -75,7 +75,7 @@ Numbers in code should be clearly understandable. Either extract the number to a
 ### Use uppercase for global variables and constants
 Use the uppercase format for global variables and constants, e.g. `COOL_VARIABLE`. Note that lua does not actually have constants, but we nonetheless use global variables as such.
 
-## Prefix private identifiers with `_`
+### Prefix private identifiers with `_`
 To indicate a variable or function is not to be used outside a module, prefix it with `_`.
 
 ### Prefer names recognizable to all audiences
