@@ -93,9 +93,8 @@ if isSomething or x ~= nil and x.isTrue() then -- BAD
 if isSomething or (x ~= nil and x.isTrue()) then -- GOOD
 ```
 
-
-
-
+### Limit nesting
+The maximum nesting level is 5. If code exceeds it, extract inner logic into functions and use early returns where possible.
 
 # Files
 ### Location of child components
