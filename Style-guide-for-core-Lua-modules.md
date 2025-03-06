@@ -83,7 +83,7 @@ When faced with a naming dilemma between a more generally used term in English a
 
 # Formatting
 ### Add a newline after a function
-Functions should be followed by a newline.
+Indentations are made with tabs. Functions should be followed by a newline.
 
 ### Surround inner statements with brackets
 In a larger boolean statement, inner statements should be surrounded by brackets.
