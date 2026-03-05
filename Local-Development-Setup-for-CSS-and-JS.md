@@ -33,7 +33,7 @@ source ~/.bashrc
 
 1. **Run `mitmproxy`:** In a terminal, just run `mitmproxy` once.
     
-    On Windows, you have to setup the computer proxy to [`[localhost:8080](http://localhost:8080/)`](http://localhost:8080) before can access the [[mitm.it](http://mitm.it/)](http://mitm.it) url.
+    On Windows, you have to setup the computer proxy to [`localhost:8080`](http://localhost:8080) before can access the [mitm.it](http://mitm.it) url.
     
 2. **Get the Certificate:** Open browser and visit `http://mitm.it`. Click your OS icon to download `mitmproxy-ca-cert.pem`.
 3. **Import Certificate:**
