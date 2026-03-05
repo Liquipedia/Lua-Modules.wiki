@@ -8,4 +8,4 @@ Headers contain either a comma-separated string or a fixed identifier. The fixed
 
 Here's a list of the fixed identifiers:
 
-https://github.com/Liquipedia/Lua-Modules/blob/d9f4ec30e9226606796488a951f8de4a1b209c1c/lua/wikis/commons/I18n/Data.lua#L73
+https://github.com/Liquipedia/Lua-Modules/blob/6ee8ccb/lua/wikis/commons/I18n/Data.lua#L73-L98
